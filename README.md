@@ -1,3 +1,5 @@
+# ABANDONADA
+
 # 🖼️ CardPNG Maker - Procesador de Imágenes en ZIP
 
 Aplicación de escritorio desarrollada en **JavaFX** que permite procesar imágenes dentro de un archivo `.zip`, eliminando esquinas blancas automáticamente y generando un nuevo archivo con las imágenes corregidas en formato `.png`.
