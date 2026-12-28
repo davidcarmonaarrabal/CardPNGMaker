@@ -1,4 +1,4 @@
-# ABANDONADA
+> **Proyecto archivado:** ya no se mantiene y queda como muestra de portfolio.
 
 # 🖼️ CardPNG Maker - Procesador de Imágenes en ZIP
 
